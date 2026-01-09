@@ -1,0 +1,41 @@
+body {
+  background: linear-gradient(#ffeef2, #fff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  position: relative;
+}
+
+img {
+  width: 260px;
+  cursor: pointer;
+}
+
+.heart {
+  position: absolute;
+  font-size: 22px;
+  animation: fly 2s ease-out forwards;
+  pointer-events: none;
+}
+
+.bubble {
+  position: absolute;
+  background: rgba(255, 200, 220, 0.9);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  animation: fly 2s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes fly {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(-80px) scale(1.4); }
+}
